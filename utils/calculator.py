@@ -7,3 +7,5 @@ def divide_num(a,b):
 def sub_num(a,b):
     return a-b
     
+def power(a,b):
+    return a**b
