@@ -9,3 +9,5 @@ def sub_num(a,b):
     
 def power(a,b):
     return a**b
+def mul_num(a,b):
+    return a*b
